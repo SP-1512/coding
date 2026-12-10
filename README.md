@@ -6,18 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 136 | 114 | 19 | 3 |
+| 140 | 117 | 20 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 15 days | 38 |
+| 2 days | 15 days | 40 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-12 | 2 |
-| 2026-10-13 | 1 |
 | 2026-10-14 | 2 |
 | 2026-10-15 | 3 |
 | 2026-10-16 | 3 |
@@ -29,31 +27,34 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-10-22 | 5 |
 | 2026-10-23 | 2 |
 | 2026-10-24 | 1 |
-| 2026-10-27 | 1 |
+| 2026-10-27 | 2 |
+| 2026-12-09 | 1 |
+| 2026-12-10 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 60 | 44% |
-| Math | 44 | 32% |
-| String | 33 | 24% |
-| Hash Table | 25 | 18% |
-| Sorting | 20 | 15% |
-| Simulation | 15 | 11% |
-| Database | 13 | 10% |
+| Array | 61 | 44% |
+| Math | 46 | 33% |
+| String | 35 | 25% |
+| Hash Table | 27 | 19% |
+| Sorting | 20 | 14% |
+| Simulation | 16 | 11% |
+| Database | 13 | 9% |
+| Two Pointers | 13 | 9% |
 | Counting | 11 | 8% |
-| Two Pointers | 11 | 8% |
 | Bit Manipulation | 7 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 60 |
+| [Array](Topics/array/) | 61 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
+| [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
 | [Counting](Topics/counting/) | 11 |
@@ -65,13 +66,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Enumeration](Topics/enumeration/) | 4 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
-| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 25 |
+| [Hash Table](Topics/hash-table/) | 27 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
-| [Math](Topics/math/) | 44 |
+| [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
+| [Math](Topics/math/) | 46 |
 | [Matrix](Topics/matrix/) | 5 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 5 |
@@ -84,12 +86,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
-| [Simulation](Topics/simulation/) | 15 |
+| [Simulation](Topics/simulation/) | 16 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 20 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 33 |
-| [String Matching](Topics/string-matching/) | 1 |
+| [String](Topics/string/) | 35 |
+| [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 11 |
+| [Two Pointers](Topics/two-pointers/) | 13 |
+| [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
