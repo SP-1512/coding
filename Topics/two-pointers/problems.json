@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T09:30:55.012Z",
+  "updatedAt": "2026-12-11T09:38:07.675Z",
   "problems": [
     {
       "frontendId": "28",
@@ -184,6 +184,26 @@
           "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
           "sha": "e789fd876f7c5d2712b4b605fc3fd07bab589fd3",
           "lastSyncedAt": "2026-10-21T07:25:41.111Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "557",
+      "title": "Reverse Words in a String III",
+      "slug": "reverse-words-in-a-string-iii",
+      "problemName": "0557-reverse-words-in-a-string-iii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
+      "folderPath": "0557-reverse-words-in-a-string-iii/",
+      "readmePath": "0557-reverse-words-in-a-string-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0557-reverse-words-in-a-string-iii.py",
+          "path": "0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.py",
+          "sha": "36269e99f2b604c5043b8cf74d6002da96d574db",
+          "lastSyncedAt": "2026-12-11T09:38:07.675Z"
         }
       ]
     },
