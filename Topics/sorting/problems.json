@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-23T13:20:23.228Z",
+  "updatedAt": "2026-12-11T08:55:17.739Z",
   "problems": [
     {
       "frontendId": "169",
@@ -324,6 +324,26 @@
           "path": "1491-average-salary-excluding-the-minimum-and-maximum-salary/1491-average-salary-excluding-the-minimum-and-maximum-salary.py",
           "sha": "61ae464322ebdac70dd5e1a6ecba9899a9cc662b",
           "lastSyncedAt": "2026-10-23T13:20:03.661Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1636",
+      "title": "Sort Array by Increasing Frequency",
+      "slug": "sort-array-by-increasing-frequency",
+      "problemName": "1636-sort-array-by-increasing-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-increasing-frequency/",
+      "folderPath": "1636-sort-array-by-increasing-frequency/",
+      "readmePath": "1636-sort-array-by-increasing-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1636-sort-array-by-increasing-frequency.py",
+          "path": "1636-sort-array-by-increasing-frequency/1636-sort-array-by-increasing-frequency.py",
+          "sha": "8d4aed17f288a0530689a8f4d0c57efd4433f0a6",
+          "lastSyncedAt": "2026-12-11T08:55:17.739Z"
         }
       ]
     },
