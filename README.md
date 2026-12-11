@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 143 | 120 | 20 | 3 |
+| 144 | 121 | 20 | 3 |
 
 ## Activity
 
@@ -29,7 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-10-27 | 2 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 2 |
-| 2026-12-11 | 3 |
+| 2026-12-11 | 4 |
 
 ## Top Tags
 
@@ -37,11 +37,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | --- | ---: | ---: |
 | Array | 62 | 43% |
 | Math | 46 | 32% |
-| String | 37 | 26% |
+| String | 38 | 26% |
 | Hash Table | 29 | 20% |
 | Sorting | 21 | 15% |
 | Simulation | 16 | 11% |
-| Two Pointers | 14 | 10% |
+| Two Pointers | 15 | 10% |
 | Database | 13 | 9% |
 | Counting | 11 | 8% |
 | Bit Manipulation | 7 | 5% |
@@ -90,9 +90,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 37 |
+| [String](Topics/string/) | 38 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 14 |
+| [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
