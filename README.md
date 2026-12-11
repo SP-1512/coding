@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 140 | 117 | 20 | 3 |
+| 141 | 118 | 20 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 15 days | 40 |
+| 3 days | 15 days | 41 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-14 | 2 |
 | 2026-10-15 | 3 |
 | 2026-10-16 | 3 |
 | 2026-10-17 | 1 |
@@ -30,16 +29,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-10-27 | 2 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 2 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 61 | 44% |
+| Array | 62 | 44% |
 | Math | 46 | 33% |
 | String | 35 | 25% |
-| Hash Table | 27 | 19% |
-| Sorting | 20 | 14% |
+| Hash Table | 28 | 20% |
+| Sorting | 21 | 15% |
 | Simulation | 16 | 11% |
 | Database | 13 | 9% |
 | Two Pointers | 13 | 9% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 61 |
+| [Array](Topics/array/) | 62 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -70,7 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 27 |
+| [Hash Table](Topics/hash-table/) | 28 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Math](Topics/math/) | 46 |
@@ -88,7 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 16 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 20 |
+| [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 35 |
 | [String Matching](Topics/string-matching/) | 2 |
