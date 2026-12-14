@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T06:46:50.839Z",
+  "updatedAt": "2026-12-14T08:56:55.371Z",
   "problems": [
     {
       "frontendId": "28",
@@ -704,6 +704,26 @@
           "path": "2264-largest-3-same-digit-number-in-string/2264-largest-3-same-digit-number-in-string.py",
           "sha": "3f7741a47d18f8de8f51c0fdf4bdb88c23d5420a",
           "lastSyncedAt": "2026-10-23T13:19:44.000Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2678",
+      "title": "Number of Senior Citizens",
+      "slug": "number-of-senior-citizens",
+      "problemName": "2678-number-of-senior-citizens",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-senior-citizens/",
+      "folderPath": "2678-number-of-senior-citizens/",
+      "readmePath": "2678-number-of-senior-citizens/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2678-number-of-senior-citizens.py",
+          "path": "2678-number-of-senior-citizens/2678-number-of-senior-citizens.py",
+          "sha": "99cdb36e7eba014ea75acd56021a936bd22b25b3",
+          "lastSyncedAt": "2026-12-14T08:56:55.371Z"
         }
       ]
     },
