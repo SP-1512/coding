@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T08:56:55.371Z",
+  "updatedAt": "2026-12-14T09:12:55.026Z",
   "problems": [
     {
       "frontendId": "28",
@@ -784,6 +784,26 @@
           "path": "3110-score-of-a-string/3110-score-of-a-string.py",
           "sha": "8bf4c8ba21ab32be883e902ec5aa2aef68833441",
           "lastSyncedAt": "2026-10-21T07:22:19.641Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3248",
+      "title": "Snake in Matrix",
+      "slug": "snake-in-matrix",
+      "problemName": "3248-snake-in-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/snake-in-matrix/",
+      "folderPath": "3248-snake-in-matrix/",
+      "readmePath": "3248-snake-in-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3248-snake-in-matrix.py",
+          "path": "3248-snake-in-matrix/3248-snake-in-matrix.py",
+          "sha": "5d0363d5f30114437fdf5e98db917014cbe2d9d0",
+          "lastSyncedAt": "2026-12-14T09:12:55.026Z"
         }
       ]
     },
