@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 144 | 121 | 20 | 3 |
+| 146 | 123 | 20 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 15 days | 41 |
+| 1 days | 15 days | 42 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-15 | 3 |
 | 2026-10-16 | 3 |
 | 2026-10-17 | 1 |
 | 2026-10-18 | 4 |
@@ -29,17 +28,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-10-27 | 2 |
 | 2026-12-09 | 1 |
 | 2026-12-10 | 2 |
-| 2026-12-11 | 4 |
+| 2026-12-11 | 5 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 62 | 43% |
-| Math | 46 | 32% |
-| String | 38 | 26% |
+| Array | 62 | 42% |
+| Math | 47 | 32% |
+| String | 40 | 27% |
 | Hash Table | 29 | 20% |
-| Sorting | 21 | 15% |
+| Sorting | 21 | 14% |
 | Simulation | 16 | 11% |
 | Two Pointers | 15 | 10% |
 | Database | 13 | 9% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 62 |
+| [Array](Topics/array/) | 63 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -72,8 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 29 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
-| [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Math](Topics/math/) | 46 |
+| [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
+| [Math](Topics/math/) | 47 |
 | [Matrix](Topics/matrix/) | 5 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 5 |
@@ -90,9 +90,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 38 |
-| [String Matching](Topics/string-matching/) | 2 |
+| [String](Topics/string/) | 40 |
+| [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
-| [Z Algorithm](Topics/z-algorithm/) | 1 |
+| [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
