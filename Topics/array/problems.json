@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T08:56:55.371Z",
+  "updatedAt": "2026-12-14T09:12:55.026Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1244,6 +1244,26 @@
           "path": "3232-find-if-digit-game-can-be-won/3232-find-if-digit-game-can-be-won.py",
           "sha": "7308d26a2c5e69d45990ecef7ebbdeec936cd115",
           "lastSyncedAt": "2026-10-23T13:20:09.067Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3248",
+      "title": "Snake in Matrix",
+      "slug": "snake-in-matrix",
+      "problemName": "3248-snake-in-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/snake-in-matrix/",
+      "folderPath": "3248-snake-in-matrix/",
+      "readmePath": "3248-snake-in-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3248-snake-in-matrix.py",
+          "path": "3248-snake-in-matrix/3248-snake-in-matrix.py",
+          "sha": "5d0363d5f30114437fdf5e98db917014cbe2d9d0",
+          "lastSyncedAt": "2026-12-14T09:12:55.026Z"
         }
       ]
     },
