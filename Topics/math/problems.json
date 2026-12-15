@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T06:46:50.839Z",
+  "updatedAt": "2026-12-15T05:15:07.251Z",
   "problems": [
     {
       "frontendId": "9",
@@ -224,6 +224,26 @@
           "path": "0342-power-of-four/0342-power-of-four.py",
           "sha": "7f3b72691f9408dec70f1680ae7ed8862d7e3634",
           "lastSyncedAt": "2026-10-21T07:24:30.012Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "343",
+      "title": "Integer Break",
+      "slug": "integer-break",
+      "problemName": "0343-integer-break",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-break/",
+      "folderPath": "0343-integer-break/",
+      "readmePath": "0343-integer-break/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0343-integer-break.py",
+          "path": "0343-integer-break/0343-integer-break.py",
+          "sha": "53c63f6ce7def146a7453c9c9e02cbd7b0f4b94b",
+          "lastSyncedAt": "2026-12-15T05:15:07.251Z"
         }
       ]
     },
