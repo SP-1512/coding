@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-10-21T07:30:38.452Z",
+  "updatedAt": "2026-12-15T05:15:07.251Z",
   "problems": [
     {
       "frontendId": "121",
@@ -44,6 +44,26 @@
           "path": "0233-number-of-digit-one/0233-number-of-digit-one.cpp",
           "sha": "7a44e9d753f7e8277e903e76e154292bd34672e6",
           "lastSyncedAt": "2026-10-21T07:30:38.452Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "343",
+      "title": "Integer Break",
+      "slug": "integer-break",
+      "problemName": "0343-integer-break",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-break/",
+      "folderPath": "0343-integer-break/",
+      "readmePath": "0343-integer-break/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0343-integer-break.py",
+          "path": "0343-integer-break/0343-integer-break.py",
+          "sha": "53c63f6ce7def146a7453c9c9e02cbd7b0f4b94b",
+          "lastSyncedAt": "2026-12-15T05:15:07.251Z"
         }
       ]
     },
