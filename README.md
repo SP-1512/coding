@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 149 | 126 | 20 | 3 |
+| 150 | 126 | 21 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 15 days | 42 |
+| 2 days | 15 days | 43 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-16 | 3 |
 | 2026-10-17 | 1 |
 | 2026-10-18 | 4 |
 | 2026-10-19 | 1 |
@@ -30,13 +29,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-10 | 2 |
 | 2026-12-11 | 5 |
 | 2026-12-14 | 4 |
+| 2026-12-15 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 65 | 44% |
-| Math | 47 | 32% |
+| Array | 65 | 43% |
+| Math | 48 | 32% |
 | String | 42 | 28% |
 | Hash Table | 29 | 19% |
 | Sorting | 21 | 14% |
@@ -63,7 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Database](Topics/database/) | 13 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Enumeration](Topics/enumeration/) | 4 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
@@ -73,7 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Hash Table](Topics/hash-table/) | 29 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
-| [Math](Topics/math/) | 47 |
+| [Math](Topics/math/) | 48 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Number Theory](Topics/number-theory/) | 5 |
