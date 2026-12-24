@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T09:38:07.675Z",
+  "updatedAt": "2026-12-24T08:56:31.685Z",
   "problems": [
     {
       "frontendId": "28",
@@ -304,6 +304,26 @@
           "path": "2108-find-first-palindromic-string-in-the-array/2108-find-first-palindromic-string-in-the-array.py",
           "sha": "857d87b941390d0b18558f914cadb586f25ff06f",
           "lastSyncedAt": "2026-10-23T13:20:13.804Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2824",
+      "title": "Count Pairs Whose Sum is Less than Target",
+      "slug": "count-pairs-whose-sum-is-less-than-target",
+      "problemName": "2824-count-pairs-whose-sum-is-less-than-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/",
+      "folderPath": "2824-count-pairs-whose-sum-is-less-than-target/",
+      "readmePath": "2824-count-pairs-whose-sum-is-less-than-target/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2824-count-pairs-whose-sum-is-less-than-target.py",
+          "path": "2824-count-pairs-whose-sum-is-less-than-target/2824-count-pairs-whose-sum-is-less-than-target.py",
+          "sha": "6b8ec8e3a33c5a2a3b12de89e2d71d50a0a41328",
+          "lastSyncedAt": "2026-12-24T08:56:31.685Z"
         }
       ]
     }
