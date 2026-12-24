@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 151 | 126 | 22 | 3 |
+| 152 | 127 | 22 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 15 days | 43 |
+| 1 days | 15 days | 44 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-17 | 1 |
 | 2026-10-18 | 4 |
 | 2026-10-19 | 1 |
 | 2026-10-20 | 1 |
@@ -30,18 +29,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-11 | 5 |
 | 2026-12-14 | 4 |
 | 2026-12-15 | 2 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 65 | 43% |
+| Array | 66 | 43% |
 | Math | 49 | 32% |
 | String | 42 | 28% |
 | Hash Table | 29 | 19% |
-| Sorting | 21 | 14% |
+| Sorting | 22 | 14% |
 | Simulation | 18 | 12% |
-| Two Pointers | 15 | 10% |
+| Two Pointers | 16 | 11% |
 | Database | 13 | 9% |
 | Counting | 11 | 7% |
 | Bit Manipulation | 7 | 5% |
@@ -50,8 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 66 |
-| [Binary Search](Topics/binary-search/) | 3 |
+| [Array](Topics/array/) | 67 |
+| [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -89,11 +89,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 18 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 21 |
+| [Sorting](Topics/sorting/) | 22 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 42 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 16 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
