@@ -6,7 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 152 | 127 | 22 | 3 |
+| 153 | 127 | 23 | 3 |
 
 ## Activity
 
@@ -29,20 +29,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-11 | 5 |
 | 2026-12-14 | 4 |
 | 2026-12-15 | 2 |
-| 2026-12-24 | 1 |
+| 2026-12-24 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 66 | 43% |
+| Array | 67 | 44% |
 | Math | 49 | 32% |
-| String | 42 | 28% |
+| String | 42 | 27% |
 | Hash Table | 29 | 19% |
 | Sorting | 22 | 14% |
 | Simulation | 18 | 12% |
-| Two Pointers | 16 | 11% |
-| Database | 13 | 9% |
+| Two Pointers | 17 | 11% |
+| Database | 13 | 8% |
 | Counting | 11 | 7% |
 | Bit Manipulation | 7 | 5% |
 
@@ -50,8 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 67 |
-| [Binary Search](Topics/binary-search/) | 4 |
+| [Array](Topics/array/) | 68 |
+| [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -94,6 +94,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [String](Topics/string/) | 42 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 16 |
+| [Two Pointers](Topics/two-pointers/) | 17 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
