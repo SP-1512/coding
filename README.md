@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 154 | 127 | 24 | 3 |
+| 155 | 128 | 24 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 15 days | 44 |
+| 2 days | 15 days | 45 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-18 | 4 |
 | 2026-10-19 | 1 |
 | 2026-10-20 | 1 |
 | 2026-10-21 | 2 |
@@ -30,16 +29,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-14 | 4 |
 | 2026-12-15 | 2 |
 | 2026-12-24 | 3 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 68 | 44% |
+| Array | 69 | 45% |
 | Math | 49 | 32% |
 | String | 42 | 27% |
 | Hash Table | 29 | 19% |
-| Sorting | 23 | 15% |
+| Sorting | 24 | 15% |
 | Simulation | 18 | 12% |
 | Two Pointers | 18 | 12% |
 | Database | 13 | 8% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 69 |
+| [Array](Topics/array/) | 70 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -59,7 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 3 |
 | [Counting](Topics/counting/) | 11 |
-| [Counting Sort](Topics/counting-sort/) | 2 |
+| [Counting Sort](Topics/counting-sort/) | 3 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 13 |
 | [Design](Topics/design/) | 1 |
@@ -70,7 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 3 |
+| [Greedy](Topics/greedy/) | 4 |
 | [Hash Table](Topics/hash-table/) | 29 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
@@ -89,7 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
 | [Simulation](Topics/simulation/) | 18 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 23 |
+| [Sorting](Topics/sorting/) | 24 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 42 |
 | [String Matching](Topics/string-matching/) | 3 |
