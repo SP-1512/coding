@@ -6,17 +6,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 156 | 128 | 25 | 3 |
+| 157 | 129 | 25 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 15 days | 45 |
+| 3 days | 15 days | 46 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-19 | 1 |
 | 2026-10-20 | 1 |
 | 2026-10-21 | 2 |
 | 2026-10-22 | 5 |
@@ -30,18 +29,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2026-12-15 | 2 |
 | 2026-12-24 | 3 |
 | 2026-12-25 | 2 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 70 | 45% |
+| Array | 71 | 45% |
 | Math | 49 | 31% |
 | String | 42 | 27% |
-| Hash Table | 29 | 19% |
-| Sorting | 25 | 16% |
+| Hash Table | 30 | 19% |
+| Sorting | 26 | 17% |
+| Simulation | 19 | 12% |
 | Two Pointers | 19 | 12% |
-| Simulation | 18 | 12% |
 | Database | 13 | 8% |
 | Counting | 11 | 7% |
 | Bit Manipulation | 7 | 4% |
@@ -50,7 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 71 |
+| [Array](Topics/array/) | 72 |
 | [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -71,7 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 4 |
-| [Hash Table](Topics/hash-table/) | 29 |
+| [Hash Table](Topics/hash-table/) | 30 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Math](Topics/math/) | 49 |
@@ -87,9 +87,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 5 |
 | [Sieve Theory](Topics/sieve-theory/) | 2 |
-| [Simulation](Topics/simulation/) | 18 |
+| [Simulation](Topics/simulation/) | 19 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 25 |
+| [Sorting](Topics/sorting/) | 26 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 42 |
 | [String Matching](Topics/string-matching/) | 3 |
